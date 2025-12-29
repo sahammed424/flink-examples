@@ -1,0 +1,7 @@
+[versions]
+flinkVersion="2.2.0"
+
+[libraries]
+flink-core = { module = "org.apache.flink:flink-core", version.ref = "flinkVersion" }
+flink-streaming-java = { module = "org.apache.flink:flink-streaming-java", version.ref = "flinkVersion" }
+flink-clients = { module = 'org.apache.flink:flink-clients', version.ref = "flinkVersion" }
